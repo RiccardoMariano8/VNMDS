@@ -1,6 +1,6 @@
 {
-  "name": "Viaggio nella mente di Somma",
-  "short_name": "Mente di Somma",
+  "name": "VNMDS",
+  "short_name": "VNMDS",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
